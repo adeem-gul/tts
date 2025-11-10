@@ -1,0 +1,50 @@
+.venv/
+env/
+venv/
+tts_env/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Project outputs and runtime artifacts
+tts_output/
+run-*/
+events.out.tfevents*
+
+# Dataset large files (keep metadata only)
+LJSpeech-1.1/wavs/
+LJSpeech-1.1/*.wav
+!LJSpeech-1.1/metadata.csv
+
+# Model weights and checkpoints
+*.pth
+*.pt
+checkpoint_*
+best_model*
+*.ckpt
+
+# Numpy and large binary caches
+*.npy
+*.npz
+
+# Python environment / packages
+tts_env/Lib/
+tts_env/Scripts/
+
+# Torch / CUDA dlls (if present inside a venv)
+*.dll
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+.idea/
